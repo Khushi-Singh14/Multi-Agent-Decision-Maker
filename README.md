@@ -33,6 +33,3 @@ The system takes a user's decision as input and passes it sequentially through t
 5. The Data Analyst Agent provides an analytical assessment.
 6. The system presents the responses from all four agents.
 
-
-- GitHub: [Khushi-Singh14](https://github.com/Khushi-Singh14)
-- LeetCode: [khushiii_1403](https://leetcode.com/u/khushiii_1403/)
